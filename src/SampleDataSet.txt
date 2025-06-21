@@ -1,0 +1,28 @@
+Enter number of zones:
+6
+
+Enter number of roads:
+5
+
+Enter road data (From To Distance):
+Padiyathalawa Mahaoya 100
+Mahaoya Mahiyanganaya 150
+Padiyathalawa Bibila 200
+Bibila Dabhana 100
+Dabhana Ampara 120
+
+Enter number of trucks:
+3
+
+Enter truck data (TruckID Type Location):
+Truck104 Organic Bibila
+Truck203 Plastic Padiyathalawa
+Truck150 General Dabhana
+
+Enter number of bin alerts:
+3
+
+Enter bin alert data (BinID Type Location FillLevel Time):
+BinA Organic Mahiyanganaya 95 08:30
+BinB Plastic Mahaoya 87 08:32
+BinC General Dabhana 90 08:34
