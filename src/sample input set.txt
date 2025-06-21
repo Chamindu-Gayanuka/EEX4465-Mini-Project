@@ -1,0 +1,28 @@
+Enter number of zones:
+6
+
+Enter number of roads:
+5
+
+Enter road data (From To Distance):
+Zone1 Zone2 100
+Zone2 Zone3 150
+Zone1 Zone4 200
+Zone4 Zone5 100
+Zone5 Zone6 120
+
+Enter number of trucks:
+3
+
+Enter truck data (TruckID Type Location):
+Truck104 Organic Zone4
+Truck203 Plastic Zone1
+Truck150 General Zone5
+
+Enter number of bin alerts:
+3
+
+Enter bin alert data (BinID Type Location FillLevel Time):
+BinA Organic Zone3 95 08:30
+BinB Plastic Zone2 87 08:32
+BinC General Zone5 90 08:34
