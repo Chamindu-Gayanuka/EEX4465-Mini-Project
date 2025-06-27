@@ -17,7 +17,7 @@ Enter number of trucks:
 Enter truck data (TruckID Type Location):
 Truck104 Organic Bibila
 Truck203 Plastic Padiyathalawa
-Truck150 General Dabhana
+Truck150 General Mahiyanganaya
 
 Enter number of bin alerts:
 3

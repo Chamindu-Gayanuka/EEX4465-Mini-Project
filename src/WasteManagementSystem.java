@@ -54,9 +54,9 @@ public class WasteManagementSystem {
             if (truck != null){
                 int distance = cityGraph.getShortestDistance(truck.location, alert.location);
                 truckManager.markTruckBusy(truck);
-                System.out.println(" \uD83D\uDE9A Assigned Truck: " + truck.id);         // 🚚
-                System.out.println(" \uD83D\uDCCD From: " + truck.location);             // 📍
-                System.out.println(" \uD83D\uDCCF Distance: " + distance + " meters\n"); // 📏
+                System.out.println(" ├─ Assigned Truck: " + truck.id);
+                System.out.println(" ├─ From: " + truck.location);
+                System.out.println(" └─ Distance: " + distance + " meters\n");
             }
             else {
                 System.out.println(" └─ No available truck found for this alert.\n");
