@@ -1,4 +1,4 @@
-.idea/
+.idea
+.vscode
 EEX4465-Mini-Project.iml
-config.bat
 node_modules
